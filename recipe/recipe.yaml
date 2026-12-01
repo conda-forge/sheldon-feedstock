@@ -1,5 +1,5 @@
 context:
-  version: "0.8.5"
+  version: "0.8.6"
 
 package:
   name: sheldon
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/rossmacarthur/sheldon/archive/${{ version }}.tar.gz
-  sha256: a32e181667ec8bf235f0c50f2671d3c0d78fbdd7502a61e2f88c7deacb534b20
+  sha256: 125f84ee020b0801845b2a55b28049ca9b36fa54f0dc6b49abd3970c6f66498a
 
 build:
-  number: 1
+  number: 0
   skip: win
 
 requirements:
